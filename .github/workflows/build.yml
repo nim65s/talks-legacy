@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: nixbuild/nix-quick-install-action@v32
+      - uses: nixbuild/nix-quick-install-action@v33
         with:
           nix_conf: |
             keep-env-derivations = true
@@ -74,7 +74,7 @@ jobs:
         run: >
           git verify-tag --raw ${{ github.ref_name }} 2>&1
           | grep -q 'VALIDSIG 9B1A79065D2F2B806C8A5A1C7D2ACDAF4653CF28'
-      - uses: nixbuild/nix-quick-install-action@v32
+      - uses: nixbuild/nix-quick-install-action@v33
         with:
           nix_conf: |
             keep-env-derivations = true
